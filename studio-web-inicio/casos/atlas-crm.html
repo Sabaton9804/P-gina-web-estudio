@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Caso de estudio: Atlas CRM — CRM para pymes con automatización y reporting." />
+  <meta name="theme-color" content="#06b6d4" />
+  <title>Atlas CRM — Caso de estudio | Tu Estudio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css" />
+  <link rel="stylesheet" href="../caso.css" />
+</head>
+<body class="case-page" style="--case-accent: #06b6d4; --case-accent2: rgba(6, 182, 212, 0.12);">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header" id="header">
+    <div class="header-inner">
+      <a class="logo" href="../index.html" aria-label="Inicio Tu Estudio">
+        <span class="logo-mark" aria-hidden="true"></span>
+        Tu Estudio
+      </a>
+      <nav class="nav-main" aria-label="Principal">
+        <a href="../index.html#trabajos">Trabajos</a>
+        <a href="../index.html#servicios">Servicios</a>
+        <a href="../index.html#proceso">Proceso</a>
+        <a href="../index.html#contacto">Contacto</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-ghost" href="mailto:hola@tuestudio.com">hola@tuestudio.com</a>
+        <a class="btn btn-solid" href="../index.html#contacto">Agendar llamada</a>
+      </div>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-mobile" aria-label="Abrir menú">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+    </div>
+    <div class="nav-mobile" id="nav-mobile" hidden>
+      <a href="../index.html#trabajos">Trabajos</a>
+      <a href="../index.html#servicios">Servicios</a>
+      <a href="../index.html#proceso">Proceso</a>
+      <a href="../index.html#contacto">Contacto</a>
+      <a class="btn btn-solid" href="../index.html#contacto">Agendar llamada</a>
+    </div>
+  </header>
+
+  <main id="contenido" class="case-main">
+    <nav class="case-breadcrumb" aria-label="Migas de pan">
+      <a href="../index.html">Inicio</a> / <a href="../index.html#trabajos">Trabajos</a> / <span aria-current="page">Atlas CRM</span>
+    </nav>
+
+    <header class="case-hero">
+      <div class="case-hero-bg" aria-hidden="true"></div>
+      <div class="case-hero-inner">
+        <p class="case-tag">Web &amp; SaaS · Ventas</p>
+        <h1>Atlas CRM</h1>
+        <p class="case-lead">
+          CRM ligero para equipos comerciales que crecieron en hojas de cálculo: embudos configurables,
+          automatizaciones por disparadores y paneles que el director comercial puede entender en un vistazo.
+        </p>
+        <dl class="case-meta-row">
+          <div class="case-meta-item">
+            <dt>Cliente</dt>
+            <dd>Red de servicios B2B</dd>
+          </div>
+          <div class="case-meta-item">
+            <dt>Duración</dt>
+            <dd>4 meses</dd>
+          </div>
+          <div class="case-meta-item">
+            <dt>Rol</dt>
+            <dd>Producto full-stack</dd>
+          </div>
+          <div class="case-meta-item">
+            <dt>Usuarios</dt>
+            <dd>120+ activos</dd>
+          </div>
+        </dl>
+        <div class="case-metrics">
+          <div class="case-metric"><strong>3×</strong><span>Velocidad de seguimiento</span></div>
+          <div class="case-metric"><strong>−35%</strong><span>Tiempo en data entry</span></div>
+          <div class="case-metric"><strong>24</strong><span>Automatizaciones activas</span></div>
+        </div>
+      </div>
+    </header>
+
+    <div class="case-visual reveal">
+      <div class="case-visual-frame">
+        <img class="case-shot" src="../assets/img/crm.jpg" alt="Atlas CRM: trabajo colaborativo y pipeline comercial" width="1200" height="675" loading="lazy" decoding="async" />
+        <span class="case-visual-label">Embudo · Vista equipo</span>
+      </div>
+    </div>
+
+    <section class="case-section reveal">
+      <h2>Contexto y reto</h2>
+      <p>
+        Las oportunidades vivían en correos y notas sueltas; no había una fuente única de verdad ni criterios comunes de etapa.
+        Implementar un CRM “de caja” chocaba con procesos ya habituales en el equipo.
+      </p>
+      <ul>
+        <li>Baja adopción histórica de herramientas impuestas desde arriba.</li>
+        <li>Necesidad de importar datos desde Excel sin perder historial.</li>
+        <li>Reporting semanal que consumía horas de un analista.</li>
+      </ul>
+    </section>
+
+    <section class="case-section reveal">
+      <h2>Solución</h2>
+      <p>
+        Definimos <strong>etapas mínimas</strong> y reglas de avance; cada oportunidad tiene dueño, próxima acción y SLA visible.
+        Automatizaciones para recordatorios, asignación por territorio y alertas de estancamiento.
+      </p>
+      <p class="case-pullquote">
+        “Si no reduce fricción en el primer día, el equipo vuelve al Excel. Por eso priorizamos velocidad de carga y atajos de teclado.”
+      </p>
+    </section>
+
+    <section class="case-section reveal">
+      <h2>Stack</h2>
+      <div class="case-stack">
+        <span class="case-pill">Next.js</span>
+        <span class="case-pill">PostgreSQL</span>
+        <span class="case-pill">Prisma</span>
+        <span class="case-pill">Tailwind</span>
+        <span class="case-pill">Vercel</span>
+      </div>
+    </section>
+
+    <section class="case-cta reveal">
+      <div class="case-cta-inner">
+        <h2>¿Herramientas internas?</h2>
+        <p>Internos y SaaS vertical: mismo enfoque — adopción primero, features después.</p>
+        <a class="btn btn-primary" href="../index.html#contacto">Contactar</a>
+      </div>
+    </section>
+
+    <nav class="case-nav-footer" aria-label="Otros casos">
+      <a class="case-nav-prev" href="salud-en-casa.html">Anterior: Salud en Casa</a>
+      <div style="display:flex;gap:1rem;flex-wrap:wrap">
+        <a href="../index.html#trabajos">Portafolio</a>
+        <a class="case-nav-next" href="editorial-aurora.html">Siguiente: Editorial Aurora</a>
+      </div>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="logo logo--footer" href="../index.html">Tu Estudio</a>
+        <p>Producto digital, diseño y desarrollo a medida para equipos ambiciosos.</p>
+      </div>
+      <div class="footer-cols">
+        <div>
+          <p class="footer-heading">Explorar</p>
+          <a href="../index.html#trabajos">Trabajos</a>
+          <a href="../index.html#servicios">Servicios</a>
+          <a href="../index.html#proceso">Proceso</a>
+          <a href="../mercado.html">Guía para contratar</a>
+        </div>
+        <div>
+          <p class="footer-heading">Legal</p>
+          <a href="#">Privacidad</a>
+          <a href="#">Términos</a>
+        </div>
+        <div>
+          <p class="footer-heading">Síguenos</p>
+          <a href="#" rel="noopener">LinkedIn</a>
+          <a href="#" rel="noopener">Instagram</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> Tu Estudio. Todos los derechos reservados.</p>
+      <p class="footer-craft">Hecho con rigor · Bogotá · Remoto</p>
+    </div>
+  </footer>
+
+  <script src="../main.js"></script>
+</body>
+</html>
