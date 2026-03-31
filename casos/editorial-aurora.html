@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Caso de estudio: Editorial Aurora — web corporativa headless, SEO y experimentación." />
+  <meta name="theme-color" content="#475569" />
+  <title>Editorial Aurora — Caso de estudio | Tu Estudio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css" />
+  <link rel="stylesheet" href="../caso.css" />
+</head>
+<body class="case-page" style="--case-accent: #64748b; --case-accent2: rgba(100, 116, 139, 0.15);">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header" id="header">
+    <div class="header-inner">
+      <a class="logo" href="../index.html" aria-label="Inicio Tu Estudio">
+        <span class="logo-mark" aria-hidden="true"></span>
+        Tu Estudio
+      </a>
+      <nav class="nav-main" aria-label="Principal">
+        <a href="../index.html#trabajos">Trabajos</a>
+        <a href="../index.html#servicios">Servicios</a>
+        <a href="../index.html#proceso">Proceso</a>
+        <a href="../index.html#contacto">Contacto</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-ghost" href="mailto:hola@tuestudio.com">hola@tuestudio.com</a>
+        <a class="btn btn-solid" href="../index.html#contacto">Agendar llamada</a>
+      </div>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-mobile" aria-label="Abrir menú">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+    </div>
+    <div class="nav-mobile" id="nav-mobile" hidden>
+      <a href="../index.html#trabajos">Trabajos</a>
+      <a href="../index.html#servicios">Servicios</a>
+      <a href="../index.html#proceso">Proceso</a>
+      <a href="../index.html#contacto">Contacto</a>
+      <a class="btn btn-solid" href="../index.html#contacto">Agendar llamada</a>
+    </div>
+  </header>
+
+  <main id="contenido" class="case-main">
+    <nav class="case-breadcrumb" aria-label="Migas de pan">
+      <a href="../index.html">Inicio</a> / <a href="../index.html#trabajos">Trabajos</a> / <span aria-current="page">Editorial Aurora</span>
+    </nav>
+
+    <header class="case-hero">
+      <div class="case-hero-bg" aria-hidden="true"></div>
+      <div class="case-hero-inner">
+        <p class="case-tag">Web &amp; SaaS · Media</p>
+        <h1>Editorial Aurora</h1>
+        <p class="case-lead">
+          Rediseño integral del sitio corporativo y de contenidos: CMS headless, SEO técnico, Core Web Vitals
+          y marco para experimentos A/B en landings de captación sin depender del equipo de ingeniería para cada copy.
+        </p>
+        <dl class="case-meta-row">
+          <div class="case-meta-item">
+            <dt>Cliente</dt>
+            <dd>Grupo editorial</dd>
+          </div>
+          <div class="case-meta-item">
+            <dt>Duración</dt>
+            <dd>5 meses</dd>
+          </div>
+          <div class="case-meta-item">
+            <dt>Rol</dt>
+            <dd>UX, front, contenido</dd>
+          </div>
+          <div class="case-meta-item">
+            <dt>Alcance</dt>
+            <dd>12 idiomas · Edge</dd>
+          </div>
+        </dl>
+        <div class="case-metrics">
+          <div class="case-metric"><strong>+52%</strong><span>Leads orgánicos</span></div>
+          <div class="case-metric"><strong>92</strong><span>Performance Lighthouse</span></div>
+          <div class="case-metric"><strong>−38%</strong><span>Rebote en landings</span></div>
+        </div>
+      </div>
+    </header>
+
+    <div class="case-visual reveal">
+      <div class="case-visual-frame">
+        <img class="case-shot" src="../assets/img/editorial.jpg" alt="Editorial Aurora: lectura y contenido digital" width="1200" height="675" loading="lazy" decoding="async" />
+        <span class="case-visual-label">Home · Jerarquía editorial</span>
+      </div>
+    </div>
+
+    <section class="case-section reveal">
+      <h2>Contexto y reto</h2>
+      <p>
+        El sitio anterior mezclaba CMS monolítico y plantillas heredadas: tiempos de carga altos, URLs inconsistentes
+        y poca flexibilidad para el equipo de marketing. Google y motores de IA priorizaban a la competencia en visibilidad.
+      </p>
+      <ul>
+        <li>Contenido duplicado entre regiones.</li>
+        <li>Equipo editorial bloqueado por dependencias técnicas para publicar.</li>
+        <li>Sin cultura de medición de experimentos en landings.</li>
+      </ul>
+    </section>
+
+    <section class="case-section reveal">
+      <h2>Solución</h2>
+      <p>
+        Arquitectura de información revisada, <strong>schema.org</strong> donde aplica, y pipeline de preview para borradores.
+        Componentes de página reutilizables con tokens de diseño; integración con analítica y mapas de calor.
+      </p>
+      <div class="case-two-col">
+        <div class="case-subblock">
+          <h3>SEO &amp; rendimiento</h3>
+          <p>ISR en rutas de alto tráfico, imágenes optimizadas por dispositivo y fuentes con subsetting.</p>
+        </div>
+        <div class="case-subblock">
+          <h3>Experimentación</h3>
+          <p>Banderas de feature y variantes de hero medidas con objetivo único de conversión por campaña.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-section reveal">
+      <h2>Stack</h2>
+      <div class="case-stack">
+        <span class="case-pill">Next.js</span>
+        <span class="case-pill">Contentful</span>
+        <span class="case-pill">Vercel</span>
+        <span class="case-pill">Edge</span>
+        <span class="case-pill">GTM</span>
+      </div>
+    </section>
+
+    <section class="case-cta reveal">
+      <div class="case-cta-inner">
+        <h2>¿Marca y contenido a escala?</h2>
+        <p>Unimos narrativa, diseño y performance para que el sitio sea un canal de adquisición, no un folleto.</p>
+        <a class="btn btn-primary" href="../index.html#contacto">Contactar</a>
+      </div>
+    </section>
+
+    <nav class="case-nav-footer" aria-label="Otros casos">
+      <a class="case-nav-prev" href="atlas-crm.html">Anterior: Atlas CRM</a>
+      <div style="display:flex;gap:1rem;flex-wrap:wrap">
+        <a href="../index.html#trabajos">Portafolio</a>
+        <a class="case-nav-next" href="finanza-clara.html">Siguiente: Finanza Clara</a>
+      </div>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="logo logo--footer" href="../index.html">Tu Estudio</a>
+        <p>Producto digital, diseño y desarrollo a medida para equipos ambiciosos.</p>
+      </div>
+      <div class="footer-cols">
+        <div>
+          <p class="footer-heading">Explorar</p>
+          <a href="../index.html#trabajos">Trabajos</a>
+          <a href="../index.html#servicios">Servicios</a>
+          <a href="../index.html#proceso">Proceso</a>
+          <a href="../mercado.html">Guía para contratar</a>
+        </div>
+        <div>
+          <p class="footer-heading">Legal</p>
+          <a href="#">Privacidad</a>
+          <a href="#">Términos</a>
+        </div>
+        <div>
+          <p class="footer-heading">Síguenos</p>
+          <a href="#" rel="noopener">LinkedIn</a>
+          <a href="#" rel="noopener">Instagram</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> Tu Estudio. Todos los derechos reservados.</p>
+      <p class="footer-craft">Hecho con rigor · Bogotá · Remoto</p>
+    </div>
+  </footer>
+
+  <script src="../main.js"></script>
+</body>
+</html>
