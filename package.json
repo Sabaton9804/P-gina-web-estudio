@@ -1,0 +1,8 @@
+{
+  "name": "pagina-web-estudio",
+  "private": true,
+  "scripts": {
+    "dev": "npx --yes serve .",
+    "start": "npx --yes serve ."
+  }
+}
